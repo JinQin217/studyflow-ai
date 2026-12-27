@@ -73,7 +73,7 @@ flowchart TD
 Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/studyflow-ai.git
+git clone https://github.com/JinQin217/studyflow-ai.git
 cd studyflow-ai
 ```
 
